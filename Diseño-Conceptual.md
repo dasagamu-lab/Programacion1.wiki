@@ -1,1 +1,1 @@
-Diseño Conceptual
+<img width="900" height="664" alt="image" src="https://github.com/user-attachments/assets/5397a2da-d8ac-4137-a4de-427bb73d22fc" />
