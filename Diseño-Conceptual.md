@@ -1,1 +1,1 @@
-or ingresado | @vinni |
+Diseño Conceptual
